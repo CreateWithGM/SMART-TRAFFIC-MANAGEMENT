@@ -1,0 +1,10 @@
+<configuration>
+    <input>
+        <net-file value="C:\SMART TRAFFIC MANAGEMENT\network1.net.xml"/>
+        <route-files value="C:\SMART TRAFFIC MANAGEMENT\routes.rou.xml"/>
+        <additional-files value="C:\SMART TRAFFIC MANAGEMENT\demo.add.xml"/>
+    </input>
+    <time>
+        <step-length value="1"/>
+    </time>
+</configuration>

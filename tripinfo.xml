@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-09-04 14:15:46 by Eclipse SUMO GUI Version 1.20.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\SMART TRAFFIC MANAGEMENT\network1.net.xml"/>
+        <route-files value="C:\SMART TRAFFIC MANAGEMENT\routes.rou.xml"/>
+        <additional-files value="C:\SMART TRAFFIC MANAGEMENT\demo.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="tripinfo.xml"/>
+    </output>
+
+    <time>
+        <step-length value="1"/>
+    </time>
+
+    <traci_server>
+        <remote-port value="60607"/>
+    </traci_server>
+
+</configuration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="1" depart="0.00" departLane="e5_1" departPos="7.10" departSpeed="0.00" departDelay="0.00" arrival="25.00" arrivalLane="e8_1" arrivalPos="89.60" arrivalSpeed="18.55" duration="25.00" routeLength="195.32" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="14.45" rerouteNo="1" devices="tripinfo_1" vType="ev" speedFactor="2.00" vaporized=""/>
+    <tripinfo id="evflow.0" depart="4.00" departLane="e1_1" departPos="7.10" departSpeed="0.00" departDelay="4.00" arrival="29.00" arrivalLane="e4_2" arrivalPos="89.60" arrivalSpeed="14.78" duration="25.00" routeLength="190.43" waitingTime="5.00" waitingCount="1" stopTime="0.00" timeLoss="15.34" rerouteNo="0" devices="tripinfo_evflow.0" vType="ev" speedFactor="2.00" vaporized=""/>
+    <tripinfo id="carflow.0" depart="0.00" departLane="e3_1" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="38.00" arrivalLane="e8_1" arrivalPos="89.60" arrivalSpeed="9.67" duration="38.00" routeLength="194.90" waitingTime="4.00" waitingCount="1" stopTime="0.00" timeLoss="18.05" rerouteNo="0" devices="tripinfo_carflow.0 routing_carflow.0" vType="car" speedFactor="0.94" vaporized=""/>
+    <tripinfo id="carflow.1" depart="3.00" departLane="e3_1" departPos="5.10" departSpeed="0.00" departDelay="3.00" arrival="41.00" arrivalLane="e8_1" arrivalPos="89.60" arrivalSpeed="9.04" duration="38.00" routeLength="194.90" waitingTime="1.00" waitingCount="1" stopTime="0.00" timeLoss="18.12" rerouteNo="0" devices="tripinfo_carflow.1 routing_carflow.1" vType="car" speedFactor="1.01" vaporized=""/>
+    <tripinfo id="evflow.1" depart="7.00" departLane="e1_1" departPos="7.10" departSpeed="0.00" departDelay="7.00" arrival="43.00" arrivalLane="e4_2" arrivalPos="89.60" arrivalSpeed="15.47" duration="36.00" routeLength="190.43" waitingTime="1.00" waitingCount="1" stopTime="0.00" timeLoss="26.23" rerouteNo="0" devices="tripinfo_evflow.1" vType="ev" speedFactor="2.00" vaporized=""/>
+    <tripinfo id="carflow.2" depart="7.00" departLane="e3_1" departPos="5.10" departSpeed="0.00" departDelay="7.00" arrival="49.00" arrivalLane="e8_1" arrivalPos="89.60" arrivalSpeed="7.53" duration="42.00" routeLength="194.90" waitingTime="2.00" waitingCount="1" stopTime="0.00" timeLoss="21.81" rerouteNo="0" devices="tripinfo_carflow.2 routing_carflow.2" vType="car" speedFactor="1.08" vaporized=""/>
+    <tripinfo id="carflow.4" depart="10.00" departLane="e3_1" departPos="5.10" departSpeed="0.00" departDelay="10.00" arrival="52.00" arrivalLane="e8_1" arrivalPos="89.60" arrivalSpeed="9.20" duration="42.00" routeLength="194.90" waitingTime="2.00" waitingCount="1" stopTime="0.00" timeLoss="22.01" rerouteNo="0" devices="tripinfo_carflow.4 routing_carflow.4" vType="car" speedFactor="0.83" vaporized=""/>
+    <tripinfo id="carflow.3" depart="9.00" departLane="e3_1" departPos="5.10" departSpeed="0.00" departDelay="9.00" arrival="55.00" arrivalLane="e8_2" arrivalPos="89.60" arrivalSpeed="9.08" duration="46.00" routeLength="194.90" waitingTime="8.00" waitingCount="3" stopTime="0.00" timeLoss="25.89" rerouteNo="0" devices="tripinfo_carflow.3 routing_carflow.3" vType="car" speedFactor="1.03" vaporized=""/>
+    <tripinfo id="0" depart="0.00" departLane="e1_1" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="60.00" arrivalLane="e4_1" arrivalPos="89.60" arrivalSpeed="9.70" duration="60.00" routeLength="197.32" waitingTime="22.00" waitingCount="4" stopTime="0.00" timeLoss="39.85" rerouteNo="0" devices="tripinfo_0" vType="car" speedFactor="1.06" vaporized=""/>
+</tripinfos>
